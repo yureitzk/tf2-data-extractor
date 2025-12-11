@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-1. ### Dependencies 
+### 1. Dependencies 
 
 Ensure you have Node.js and npm installed.
 
@@ -11,12 +11,12 @@ npm i
 ```
 
 
-2. ### Data Source 
+### 2. Data Source 
 
 You need a TF2 data file, `items.txt`, that's is located in `tf/scripts/items/items_game.txt`.
 
 
-3. ### Running the parser
+### 3. Running the parser
 
 ```sh
 node index.js
